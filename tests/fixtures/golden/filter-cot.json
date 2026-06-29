@@ -1,0 +1,52 @@
+{
+  "name": "filter_cot",
+  "rows": [
+    {
+      "title": "Bump lodash to fix known CVE"
+    },
+    {
+      "title": "Migrate database from Postgres 13 to 16 with zero downtime"
+    }
+  ],
+  "langex": "The {title} is a small, self-contained task for a first-time contributor",
+  "options": {
+    "default": true,
+    "strategy": "cot",
+    "return_explanations": true,
+    "return_all": true
+  },
+  "messages": [
+    [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Let's think step by step. Use the following format to provide your answer:\n        Reasoning:\n<Your reasoning here. >\n\nAnswer: <Your answer here. The answer should be either True or False>\n        "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abBump lodash to fix known CVE\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      }
+    ],
+    [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Let's think step by step. Use the following format to provide your answer:\n        Reasoning:\n<Your reasoning here. >\n\nAnswer: <Your answer here. The answer should be either True or False>\n        "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abMigrate database from Postgres 13 to 16 with zero downtime\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      }
+    ]
+  ],
+  "expectedRows": [
+    {
+      "title": "Bump lodash to fix known CVE",
+      "_filter": true,
+      "explanation_filter": "The task is a small dependency update."
+    },
+    {
+      "title": "Migrate database from Postgres 13 to 16 with zero downtime",
+      "_filter": false,
+      "explanation_filter": "The task is a large infrastructure migration."
+    }
+  ]
+}

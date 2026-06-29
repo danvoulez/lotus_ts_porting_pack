@@ -1,0 +1,57 @@
+{
+  "name": "extract_basic",
+  "rows": [
+    {
+      "text": "Great product!",
+      "rating": 5
+    },
+    {
+      "text": "Terrible service",
+      "rating": 1
+    }
+  ],
+  "inputColumns": [
+    "text",
+    "rating"
+  ],
+  "outputSchema": {
+    "sentiment": "positive/negative/neutral",
+    "emotion": "joy/anger/sadness"
+  },
+  "messages": [
+    [
+      {
+        "role": "system",
+        "content": "The user will provide the columns that need to be extracted and some relevant context.\nYour job is to extract these columns and provide only a concise value for each field.\nHere is a description of each field: {'sentiment': 'positive/negative/neutral', 'emotion': 'joy/anger/sadness'}\nThe response should be valid JSON format with the following fields: sentiment, emotion.\n"
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: \u00abGreat product!\u00bb\n[Rating]: \u00ab5\u00bb\n\n\nNone"
+      }
+    ],
+    [
+      {
+        "role": "system",
+        "content": "The user will provide the columns that need to be extracted and some relevant context.\nYour job is to extract these columns and provide only a concise value for each field.\nHere is a description of each field: {'sentiment': 'positive/negative/neutral', 'emotion': 'joy/anger/sadness'}\nThe response should be valid JSON format with the following fields: sentiment, emotion.\n"
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: \u00abTerrible service\u00bb\n[Rating]: \u00ab1\u00bb\n\n\nNone"
+      }
+    ]
+  ],
+  "expectedRows": [
+    {
+      "text": "Great product!",
+      "rating": 5,
+      "sentiment": "positive",
+      "emotion": "joy"
+    },
+    {
+      "text": "Terrible service",
+      "rating": 1,
+      "sentiment": "negative",
+      "emotion": "anger"
+    }
+  ]
+}

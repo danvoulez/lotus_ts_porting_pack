@@ -1,0 +1,42 @@
+{
+  "name": "filter_basic",
+  "rows": [
+    {
+      "title": "Fix typo in README"
+    },
+    {
+      "title": "Implement distributed transaction support"
+    }
+  ],
+  "langex": "The {title} is a small, self-contained task for a first-time contributor",
+  "options": {
+    "default": true
+  },
+  "messages": [
+    [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abFix typo in README\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      }
+    ],
+    [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abImplement distributed transaction support\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      }
+    ]
+  ],
+  "expectedRows": [
+    {
+      "title": "Fix typo in README"
+    }
+  ]
+}

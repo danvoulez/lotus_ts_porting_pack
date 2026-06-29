@@ -1,0 +1,20 @@
+{
+  "name": "filter_basic",
+  "description": "Baseline sem_filter on two rows with True/False outputs",
+  "rows": [
+    { "title": "Fix typo in README" },
+    { "title": "Implement distributed transaction support" }
+  ],
+  "langex": "The {title} is a small, self-contained task for a first-time contributor",
+  "options": {
+    "default": true
+  },
+  "rawOutputs": ["True", "False"],
+  "expectedPostprocess": {
+    "outputs": [true, false],
+    "explanations": [null, null]
+  },
+  "expectedRows": [
+    { "title": "Fix typo in README" }
+  ]
+}

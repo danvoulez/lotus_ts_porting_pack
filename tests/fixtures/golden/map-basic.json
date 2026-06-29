@@ -1,0 +1,44 @@
+{
+  "name": "map_basic",
+  "rows": [
+    {
+      "document": "Harry is happy and loves cats"
+    },
+    {
+      "document": "Harry is feeling nauseous"
+    }
+  ],
+  "langex": "Label the sentiment of Harry in the {document} as positive/negative/neutral. Answer in one word.",
+  "messages": [
+    [
+      {
+        "role": "system",
+        "content": "The user will provide an instruction and some relevant context.\nYour job is to answer the user's instruction given the context."
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Document]: \u00abHarry is happy and loves cats\u00bb\n\n\nInstruction: Label the sentiment of Harry in the Document as positive/negative/neutral. Answer in one word."
+      }
+    ],
+    [
+      {
+        "role": "system",
+        "content": "The user will provide an instruction and some relevant context.\nYour job is to answer the user's instruction given the context."
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Document]: \u00abHarry is feeling nauseous\u00bb\n\n\nInstruction: Label the sentiment of Harry in the Document as positive/negative/neutral. Answer in one word."
+      }
+    ]
+  ],
+  "expectedRows": [
+    {
+      "document": "Harry is happy and loves cats",
+      "_map": "Positive"
+    },
+    {
+      "document": "Harry is feeling nauseous",
+      "_map": "Negative"
+    }
+  ]
+}

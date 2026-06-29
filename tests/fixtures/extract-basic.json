@@ -1,0 +1,31 @@
+{
+  "name": "extract_basic",
+  "description": "Baseline sem_extract parses JSON into typed columns",
+  "rows": [
+    { "text": "Great product!", "rating": 5 },
+    { "text": "Terrible service", "rating": 1 }
+  ],
+  "inputColumns": ["text", "rating"],
+  "outputSchema": {
+    "sentiment": "positive/negative/neutral",
+    "emotion": "joy/anger/sadness"
+  },
+  "options": {
+    "extractQuotes": false
+  },
+  "rawOutputs": [
+    "{\"sentiment\": \"positive\", \"emotion\": \"joy\"}",
+    "{\"sentiment\": \"negative\", \"emotion\": \"anger\"}"
+  ],
+  "expectedPostprocess": {
+    "outputs": [
+      { "sentiment": "positive", "emotion": "joy" },
+      { "sentiment": "negative", "emotion": "anger" }
+    ],
+    "explanations": [null, null]
+  },
+  "expectedRows": [
+    { "text": "Great product!", "rating": 5, "sentiment": "positive", "emotion": "joy" },
+    { "text": "Terrible service", "rating": 1, "sentiment": "negative", "emotion": "anger" }
+  ]
+}

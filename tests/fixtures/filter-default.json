@@ -1,0 +1,22 @@
+{
+  "name": "filter_default",
+  "description": "sem_filter defaults to true when the LM returns an unparseable answer",
+  "rows": [
+    { "title": "Update copyright year" },
+    { "title": "Refactor auth to OAuth2" }
+  ],
+  "langex": "The {title} is a small, self-contained task for a first-time contributor",
+  "options": {
+    "default": true,
+    "outputTokens": ["Yes", "No"]
+  },
+  "rawOutputs": ["Yes", "maybe"],
+  "expectedPostprocess": {
+    "outputs": [true, true],
+    "explanations": [null, null]
+  },
+  "expectedRows": [
+    { "title": "Update copyright year" },
+    { "title": "Refactor auth to OAuth2" }
+  ]
+}

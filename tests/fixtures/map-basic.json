@@ -1,0 +1,21 @@
+{
+  "name": "map_basic",
+  "description": "Baseline sem_map appends a new output column",
+  "rows": [
+    { "document": "Harry is happy and loves cats" },
+    { "document": "Harry is feeling nauseous" }
+  ],
+  "langex": "Label the sentiment of Harry in the {document} as positive/negative/neutral. Answer in one word.",
+  "options": {
+    "outputColumn": "sentiment"
+  },
+  "rawOutputs": ["Positive", "Negative"],
+  "expectedPostprocess": {
+    "outputs": ["Positive", "Negative"],
+    "explanations": [null, null]
+  },
+  "expectedRows": [
+    { "document": "Harry is happy and loves cats", "sentiment": "Positive" },
+    { "document": "Harry is feeling nauseous", "sentiment": "Negative" }
+  ]
+}

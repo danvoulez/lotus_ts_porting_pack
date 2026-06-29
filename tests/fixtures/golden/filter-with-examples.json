@@ -1,0 +1,84 @@
+{
+  "name": "filter_with_examples",
+  "rows": [
+    {
+      "title": "Add dark mode support to dashboard"
+    },
+    {
+      "title": "Support multi-region active-active replication"
+    }
+  ],
+  "langex": "The {title} is a small, self-contained task for a first-time contributor",
+  "options": {
+    "default": true
+  },
+  "examples": [
+    {
+      "title": "Remove unused import in utils.py",
+      "Answer": true
+    },
+    {
+      "title": "Build custom query planner to replace third-party dependency",
+      "Answer": false
+    }
+  ],
+  "messages": [
+    [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abRemove unused import in utils.py\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      },
+      {
+        "role": "assistant",
+        "content": "Answer: True"
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abBuild custom query planner to replace third-party dependency\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      },
+      {
+        "role": "assistant",
+        "content": "Answer: False"
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abAdd dark mode support to dashboard\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      }
+    ],
+    [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abRemove unused import in utils.py\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      },
+      {
+        "role": "assistant",
+        "content": "Answer: True"
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abBuild custom query planner to replace third-party dependency\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      },
+      {
+        "role": "assistant",
+        "content": "Answer: False"
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Title]: \u00abSupport multi-region active-active replication\u00bb\n\n\nClaim: The Title is a small, self-contained task for a first-time contributor"
+      }
+    ]
+  ],
+  "expectedRows": [
+    {
+      "title": "Add dark mode support to dashboard"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "langex_basic",
+  "description": "parseCols extracts ordered, unique column references",
+  "expressions": [
+    { "text": "The {title} is a {tag}", "expected": ["title", "tag"] },
+    { "text": "{{escaped}} {title} and {title}", "expected": ["title"] }
+  ]
+}
